@@ -69,6 +69,7 @@ _[Contribute to list!](#contributing)_
 Tools for tracking events that show buying intent or account activity, such as website visits, product usage, job changes, funding, hiring, news, and community activity.
 
 - [Common Room](https://www.commonroom.io/) - A customer intelligence platform for unifying product, community, website, job, and intent signals into actionable GTM workflows.
+- [Lurka](https://github.com/getcargohq/lurka) - An open-source app that reads everyone who engaged with an X or LinkedIn post and sorts out who could buy.
 
 _[Contribute to list!](#contributing)_
 
