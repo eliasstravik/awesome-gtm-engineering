@@ -35,6 +35,7 @@ Tools for applying AI to GTM use cases, including research, personalization, cop
 
 - [ChatGPT](https://chatgpt.com/) - An AI assistant from OpenAI for drafting, analysis, research, coding, data cleanup, and GTM workflow support.
 - [Claude](https://claude.ai/) - An AI assistant from Anthropic for writing, analysis, coding, research, and agent-style work across documents and tools.
+- [Kling AI](https://kling.ai/) - An AI video and image generation platform with open-source [agent skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP support for GTM launch videos, ad creative, and visual outbound workflows.
 
 _[Contribute to list!](#contributing)_
 
