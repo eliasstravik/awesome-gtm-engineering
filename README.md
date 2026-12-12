@@ -35,6 +35,7 @@ Tools for applying AI to GTM use cases, including research, personalization, cop
 
 - [ChatGPT](https://chatgpt.com/) - An AI assistant from OpenAI for drafting, analysis, research, coding, data cleanup, and GTM workflow support.
 - [Claude](https://claude.ai/) - An AI assistant from Anthropic for writing, analysis, coding, research, and agent-style work across documents and tools.
+- [GTM Engineering Skills](https://github.com/pengirlchetna/gtm-engineering-skills) - Open-source agent skills for Claude Code, Cursor and Codex that build signal-based lead lists, cold email and DM sequences, tracking plans, attribution and GTM stack audits. [![GitHub stars](https://img.shields.io/github/stars/pengirlchetna/gtm-engineering-skills?style=social)](https://github.com/pengirlchetna/gtm-engineering-skills)
 
 _[Contribute to list!](#contributing)_
 
