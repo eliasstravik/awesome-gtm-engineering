@@ -69,6 +69,7 @@ _[Contribute to list!](#contributing)_
 Tools for tracking events that show buying intent or account activity, such as website visits, product usage, job changes, funding, hiring, news, and community activity.
 
 - [Common Room](https://www.commonroom.io/) - A customer intelligence platform for unifying product, community, website, job, and intent signals into actionable GTM workflows.
+- [Warmgraph](https://github.com/psinglap/warmgraph) - Open-source loop that tracks community signals on Reddit, Hacker News, GitHub, Stack Overflow, X and LinkedIn, drafts replies with Claude for a person to approve, and reports to Slack.
 
 _[Contribute to list!](#contributing)_
 
