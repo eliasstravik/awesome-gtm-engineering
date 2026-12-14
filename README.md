@@ -46,7 +46,7 @@ Tools for finding, enriching, cleaning, validating, and maintaining company and 
 - [Crunchbase](https://www.crunchbase.com/) - A company intelligence platform for researching companies, funding, investors, acquisitions, leadership, and growth signals.
 - [Ocean.io](https://www.ocean.io/) - A B2B data platform for finding lookalike companies, building account lists, and using company data in GTM workflows.
 - [HG Insights](https://hginsights.com/) - A revenue growth intelligence platform for technographic, firmographic, spend, intent, and market data used for segmentation, targeting, and account prioritization.
-- [Graviola](https://graviola.dev/product) - Hosted people search and available work-contact data for AI-assisted candidate sourcing and B2B prospecting through MCP and REST APIs.
+- [Graviola](https://graviola.dev/product) - By Heuv Technologies, Graviola provides hosted people search and available work-contact data for AI-assisted candidate sourcing and B2B prospecting through MCP and REST APIs.
 
 _[Contribute to list!](#contributing)_
 
