@@ -45,6 +45,7 @@ Tools for finding, enriching, cleaning, validating, and maintaining company and 
 - [BuiltWith](https://builtwith.com/) - A technology lookup and market intelligence platform for identifying what software, infrastructure, and web technologies companies use.
 - [Crunchbase](https://www.crunchbase.com/) - A company intelligence platform for researching companies, funding, investors, acquisitions, leadership, and growth signals.
 - [Ocean.io](https://www.ocean.io/) - A B2B data platform for finding lookalike companies, building account lists, and using company data in GTM workflows.
+- [StoreMundi](https://storemundi.eu/) - European ecommerce intelligence for finding webshops by platform and technology, enriching accounts, discovering lookalikes, and tracking platform changes through an API and MCP.
 - [HG Insights](https://hginsights.com/) - A revenue growth intelligence platform for technographic, firmographic, spend, intent, and market data used for segmentation, targeting, and account prioritization.
 
 _[Contribute to list!](#contributing)_
