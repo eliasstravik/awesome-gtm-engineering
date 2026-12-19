@@ -35,6 +35,7 @@ Tools for applying AI to GTM use cases, including research, personalization, cop
 
 - [ChatGPT](https://chatgpt.com/) - An AI assistant from OpenAI for drafting, analysis, research, coding, data cleanup, and GTM workflow support.
 - [Claude](https://claude.ai/) - An AI assistant from Anthropic for writing, analysis, coding, research, and agent-style work across documents and tools.
+- [Momentum AI](https://agents.needmomentum.com/ai-managed-agents/) - A managed AI agent platform for RevOps, inbound phone handling, inbox triage, meeting follow-through, and weekly account reporting with human sign-off.
 
 _[Contribute to list!](#contributing)_
 
