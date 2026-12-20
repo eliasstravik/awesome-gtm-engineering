@@ -26,6 +26,7 @@ Tools for building automated workflows across sales, marketing, and CRM systems.
 - [Cargo](https://www.getcargo.ai/) - A GTM infrastructure platform for building revenue workflows across data, handoffs, automation, and AI agents.
 - [Octave](https://www.octavehq.com/) - An agentic GTM platform for turning ICP, positioning, and market context into research, qualification, personalization, and outbound workflows.
 - [Deepline](https://deepline.com/) - An agent-native GTM API and CLI for enrichment, validation, waterfalls, scoring, and CRM writeback from coding agents or scripts.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 _[Contribute to list!](#contributing)_
 
