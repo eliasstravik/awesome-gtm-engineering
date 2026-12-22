@@ -69,6 +69,7 @@ _[Contribute to list!](#contributing)_
 Tools for tracking events that show buying intent or account activity, such as website visits, product usage, job changes, funding, hiring, news, and community activity.
 
 - [Common Room](https://www.commonroom.io/) - A customer intelligence platform for unifying product, community, website, job, and intent signals into actionable GTM workflows.
+- [Wildcard](https://trywildcard.ai/) - Website visitor identification that detects AI agents visiting a B2B site, links them to the person who sent them, and shows which pages they view.
 
 _[Contribute to list!](#contributing)_
 
