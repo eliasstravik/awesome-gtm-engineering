@@ -96,6 +96,7 @@ _[Contribute to list!](#contributing)_
 Tools for managing CRM data, fields, objects, syncs, hygiene, and revenue system operations.
 
 - [Attio](https://attio.com/) - An AI CRM with a flexible data model for managing contacts, companies, deals, workflows, and GTM records.
+- [CRMforAgents.ai](https://crmforagents.ai/) - AI-native CRM built for autonomous AI agents and GTM workflows with structured contact, deal, and pipeline APIs.
 - [Twenty](https://twenty.com/) - An open-source CRM for contacts, companies, opportunities, custom objects, workflows, and self-hosted CRM setups. [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social)](https://github.com/twentyhq/twenty)
 
 _[Contribute to list!](#contributing)_
