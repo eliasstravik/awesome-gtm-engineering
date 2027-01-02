@@ -97,6 +97,7 @@ Tools for managing CRM data, fields, objects, syncs, hygiene, and revenue system
 
 - [Attio](https://attio.com/) - An AI CRM with a flexible data model for managing contacts, companies, deals, workflows, and GTM records.
 - [Twenty](https://twenty.com/) - An open-source CRM for contacts, companies, opportunities, custom objects, workflows, and self-hosted CRM setups. [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social)](https://github.com/twentyhq/twenty)
+- [obop](https://obop.dev/) - A self-hosted CRM with an MCP server for looking up sales leads while masking contact details. [![GitHub stars](https://img.shields.io/github/stars/SpaceCorps/obop?style=social)](https://github.com/SpaceCorps/obop)
 
 _[Contribute to list!](#contributing)_
 
